@@ -39,7 +39,8 @@ def page(url):
     result["ok"] = result.get("status")==200 and result.get("final")==url and h.canonical==[url] and h.h1==1 and not re.search(r"\bnoindex\b", " ".join(h.robots+[result.get("x_robots_tag","")]), re.I)
     return result
 robots, text = get(ORIGIN+"/robots.txt")
-robots["body"] = text[:4000]
+robots["body_excerpt"] = text[:500]
+robots["ok"] = robots.get("status")==200 and robots.get("final")==ORIGIN+"/robots.txt" and "text/plain" in (robots.get("content_type") or "").lower() and bool(re.search(r"(?im)^User-agent:\s*\*",text)) and bool(re.search(r"(?im)^Sitemap:\s*https://acpro\.kz/sitemap\.xml\s*$",text))
 sitemap, xml = get(ORIGIN+"/sitemap.xml")
 urls = []
 try:
@@ -49,11 +50,26 @@ except ET.ParseError as e:
     sitemap["parse_error"]=str(e)
 valid = [u for u in dict.fromkeys(urls) if urlsplit(u).scheme=="https" and urlsplit(u).netloc=="acpro.kz"]
 sitemap["url_count"]=len(urls)
+sitemap["ok"]=sitemap.get("status")==200 and sitemap.get("final")==ORIGIN+"/sitemap.xml" and "xml" in (sitemap.get("content_type") or "").lower() and bool(urls) and len(urls)==len(valid)
 sitemap["invalid_or_duplicate_count"]=len(urls)-len(valid)
 with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
     pages=list(pool.map(page,valid[:100]))
 redirects=[get(u)[0] for u in ["http://acpro.kz/","https://www.acpro.kz/"]]
-report={"robots":robots,"sitemap":sitemap,"pages":pages,"redirects":redirects,"new_pages":[page(ORIGIN+"/"+slug+".html") for slug in ["ozonirovanie-astana","uborka-posle-pozhara-astana"] if ORIGIN+"/"+slug+".html" not in valid],"limitations":["HTTP checks are not proof of indexing or ranking.","No requests to private panels, no submissions."]}
-report["summary"]={"pages_ok":sum(p["ok"] for p in pages),"pages_checked":len(pages)}
+for redirect in redirects:
+    redirect["ok"]=redirect.get("status")==200 and redirect.get("final")==ORIGIN+"/"
+manifest=json.loads(Path("seo-manifest.json").read_text(encoding="utf-8"))
+expected=[p["url"] for p in manifest["pages"]]+[ORIGIN+"/privacy.html"]
+missing=[url for url in expected if url not in valid]
+# When the sitemap cannot be read, probe only representative pages, not the entire catalogue.
+sample=[ORIGIN+"/",ORIGIN+"/services.html",ORIGIN+"/prices.html",ORIGIN+"/kk/",ORIGIN+"/en/",ORIGIN+"/ozonirovanie-astana.html",ORIGIN+"/uborka-posle-pozhara-astana.html",ORIGIN+"/chistka-bytovoy-tehniki-astana.html"]
+if not valid:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+        pages=list(pool.map(page,sample))
+
+report={"robots":robots,"sitemap":sitemap,"pages":pages,"redirects":redirects,"expected_count":len(expected),"missing_from_sitemap":missing,"limitations":["HTTP checks are not proof of indexing or ranking.","No requests to private panels, no submissions."]}
+ready=robots["ok"] and sitemap["ok"] and not missing and bool(pages) and all(p["ok"] for p in pages) and all(r["ok"] for r in redirects)
+report["summary"]={"pages_ok":sum(p["ok"] for p in pages),"pages_checked":len(pages),"expected_count":len(expected),"missing_count":len(missing),"status":"PASS" if ready else "BLOCKED_OR_NOT_DEPLOYED"}
 Path("production-seo-audit.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
-print(json.dumps({k:report[k] for k in ["robots","sitemap","redirects","new_pages","summary"]},ensure_ascii=False))
+print(json.dumps({k:report[k] for k in ["robots","sitemap","redirects","summary"]},ensure_ascii=False))
+if not ready:
+    raise SystemExit(1)
