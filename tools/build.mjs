@@ -64,6 +64,6 @@ for(const lang of langs){
   entries.push({slug,lang,url:canonical,title,description});dom.window.close();
  }
 }
-fs.writeFileSync(path.join(root,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+entries.map(e=>'<url><loc>'+e.url+'</loc></url>').join('')+'<url><loc>https://acpro.kz/privacy.html</loc></url></urlset>\n');
+fs.writeFileSync(path.join(root,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">'+entries.map(e=>'<url><loc>'+e.url+'</loc>'+langs.map(l=>'<xhtml:link rel="alternate" hreflang="'+l+'" href="'+url(e.slug,l)+'"/>').join('')+'<xhtml:link rel="alternate" hreflang="x-default" href="'+url(e.slug,'ru')+'"/></url>').join('')+'<url><loc>https://acpro.kz/privacy.html</loc></url></urlset>\n');
 fs.writeFileSync(path.join(root,'seo-manifest.json'),JSON.stringify({canonicalOrigin:'https://acpro.kz',pages:entries},null,2)+'\n');
 console.log('Built '+entries.length+' complete, indexable HTML pages in ru/kk/en.');
