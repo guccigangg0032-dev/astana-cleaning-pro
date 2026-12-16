@@ -30,3 +30,14 @@ jobs:
             /tmp/acpro-release.manifest.json
           if-no-files-found: error
           retention-days: 7
+      - name: Audit current public domain (read-only)
+        continue-on-error: true
+        run: python3 tools/check_production.py
+      - name: Save public-domain audit
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: acpro-production-seo-audit
+          path: production-seo-audit.json
+          if-no-files-found: warn
+          retention-days: 7
