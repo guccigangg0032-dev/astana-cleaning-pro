@@ -39,12 +39,12 @@ let manifest,content;
 try{manifest=JSON.parse(read('seo-manifest.json'));content=JSON.parse(read('service-content.json'));}
 catch{console.error(JSON.stringify({status:'FAILED',reason:'Built manifest/service-content JSON missing or invalid.'}));process.exit(1);}
 check(manifest.canonicalOrigin===ORIGIN,'Manifest canonicalOrigin must be the primary HTTPS host.');
-check(Array.isArray(content.pages)&&content.pages.length===8,'Expected eight service-content pages.');
+check(Array.isArray(content.pages)&&content.pages.length===12,'Expected twelve service-content pages.');
 const serviceSlugs=new Set((content.pages??[]).map(p=>p.slug));
 for(const slug of serviceSlugs)check(typeof slug==='string'&&/^[a-z0-9-]+$/.test(slug),'Service slug must have no extension, slash or unsafe characters.');
 const slugs=new Set([...BASE,...serviceSlugs]);
-check(slugs.size===17,'Expected nine base slugs plus eight distinct service slugs.');
-check(Array.isArray(manifest.pages)&&manifest.pages.length===51,'Expected 51 manifest entries (17 slugs × 3 languages).');
+check(slugs.size===21,'Expected nine base slugs plus twelve distinct service slugs.');
+check(Array.isArray(manifest.pages)&&manifest.pages.length===63,'Expected 63 manifest entries (21 slugs × 3 languages).');
 const entries=manifest.pages??[],byUrl=new Map(),byKey=new Map();
 for(const e of entries){
   check(slugs.has(e.slug)&&LANGS.includes(e.lang),'Manifest entry has an unexpected slug/language.');
@@ -141,7 +141,7 @@ for(const relative of htmlFiles){
   }
 }
 for(const e of entries)check(exists(diskPath(new URL(e.url))),'Manifest URL missing HTML: '+e.url);
-check(serviceSchemaCount===24,'Expected 24 Service entities (eight services × three languages).');
+check(serviceSchemaCount===36,'Expected 36 Service entities (twelve services × three languages).');
 
 // Explicit reciprocal checks across emitted HTML, independent of manifest formatting.
 for(const [relative,{doc}]of docs){
