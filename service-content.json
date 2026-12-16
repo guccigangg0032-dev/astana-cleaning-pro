@@ -760,6 +760,546 @@
           }
         ]
       }
+    },
+    {
+      "slug": "ozonirovanie-astana",
+      "related": [
+        "generalnaya-uborka-astana",
+        "uborka-kvartir-astana",
+        "uborka-posle-pozhara-astana"
+      ],
+      "ru": {
+        "title": "Озонирование помещений в Астане | Astana Cleaning Pro",
+        "description": "Озонирование пустых помещений в Астане от 12 000 ₸ после оценки задачи. Условия безопасности, ограничения и предварительный расчёт.",
+        "h1": "Озонирование помещений в Астане",
+        "intro": "Astana Cleaning Pro принимает заявки на специализированное озонирование пустых помещений. Возможность обработки оценивается индивидуально; озон опасен при вдыхании.",
+        "sections": [
+          {
+            "heading": "Сколько стоит озонирование",
+            "text": "Начальная стоимость — от 12 000 ₸. Для расчёта сообщите площадь, высоту потолков, источник запаха, назначение помещения и район Астаны. Итоговую цену согласуем до работ."
+          },
+          {
+            "heading": "Когда обработку не проводят",
+            "text": "В помещении не должно быть людей и животных. Важно исключить воздействие на соседние помещения. Возвращение допускается только после проветривания и подтверждения безопасной концентрации специалистом. Если безопасные условия нельзя обеспечить, обработка не проводится."
+          },
+          {
+            "heading": "Ограничения услуги",
+            "text": "Озонирование не заменяет удаление источника запаха, устранение протечек и плесени, механическую очистку и вентиляцию. Полное удаление запаха и обеззараживание не гарантируются."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Можно ли находиться внутри во время обработки?",
+            "a": "Нет. Озон вреден при вдыхании. Доступ в помещение согласуется после подтверждения безопасных условий."
+          },
+          {
+            "q": "Как узнать цену для 200 м²?",
+            "a": "Укажите площадь, высоту потолков и причину обращения. Для объекта 200 м² требуется индивидуальный расчёт, а не умножение стартовой цены на площадь."
+          }
+        ]
+      },
+      "kk": {
+        "title": "Астанада үй-жайды озондау | Astana Cleaning Pro",
+        "description": "Астанада бос үй-жайды озондау 12 000 ₸ бастап. Қауіпсіздік талаптары, шектеулер және алдын ала есеп.",
+        "h1": "Астанада үй-жайды озондау",
+        "intro": "Astana Cleaning Pro бос үй-жайды арнайы озондау бойынша өтінім қабылдайды. Өңдеу мүмкіндігі жеке бағаланады. Озонды жұту денсаулыққа қауіпті.",
+        "sections": [
+          {
+            "heading": "Озондау бағасы",
+            "text": "Бастапқы баға 12 000 ₸ бастап. Есеп үшін ауданын, төбе биіктігін, иіс көзін, үй-жайдың мақсатын және Астана ауданын көрсетіңіз. Соңғы баға жұмысқа дейін келісіледі."
+          },
+          {
+            "heading": "Қауіпсіздік шарттары",
+            "text": "Үй-жайда адамдар мен жануарлар болмауы керек. Көрші үй-жайларға әсер етпеу қажет. Желдетуден және маман қауіпсіз концентрацияны растағаннан кейін ғана кіруге болады. Қауіпсіздік қамтамасыз етілмесе, өңдеу жүргізілмейді."
+          },
+          {
+            "heading": "Қызмет шектеулері",
+            "text": "Озондау иіс көзін, су ағуын немесе зеңді жоюды, механикалық тазалауды және желдетуді алмастырмайды. Иістің толық кетуіне және зарарсыздандыруға кепілдік берілмейді."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Өңдеу кезінде іште болуға бола ма?",
+            "a": "Жоқ. Озонды жұту зиянды. Қауіпсіз жағдай расталғаннан кейін ғана кіруге болады."
+          },
+          {
+            "q": "200 м² үшін бағаны қалай білемін?",
+            "a": "Ауданын, төбе биіктігін және өтінім себебін көрсетіңіз. 200 м² нысан үшін жеке есеп қажет."
+          }
+        ]
+      },
+      "en": {
+        "title": "Ozone treatment in Astana | Astana Cleaning Pro",
+        "description": "Ozone treatment for vacant premises in Astana from KZT 12,000, subject to assessment. Safety, limitations and individual quotes.",
+        "h1": "Ozone treatment in Astana",
+        "intro": "Astana Cleaning Pro accepts enquiries for specialist ozone treatment of vacant premises. Suitability is assessed individually; inhaling ozone is hazardous.",
+        "sections": [
+          {
+            "heading": "How much does ozone treatment cost?",
+            "text": "Starting price: KZT 12,000. Provide floor area, ceiling height, odour source, property use and district in Astana. The final price is agreed before work."
+          },
+          {
+            "heading": "Safety requirements",
+            "text": "People and animals must be absent, and exposure in neighbouring spaces must be prevented. Re-entry is permitted only after ventilation and confirmation of a safe concentration by a specialist. Treatment is not performed if safe conditions cannot be ensured."
+          },
+          {
+            "heading": "Limitations",
+            "text": "Ozone treatment does not replace removal of odour sources, remediation of leaks or mould, physical cleaning or ventilation. Complete odour removal and disinfection are not guaranteed."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Can I stay inside during treatment?",
+            "a": "No. Ozone is harmful to breathe. Access is allowed only after safe conditions are confirmed."
+          },
+          {
+            "q": "What is the price for 200 m²?",
+            "a": "Provide the floor area, ceiling height and reason for the enquiry. A 200 m² property needs an individual quote."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "uborka-posle-pozhara-astana",
+      "related": [
+        "generalnaya-uborka-astana",
+        "uborka-posle-remonta-astana",
+        "ozonirovanie-astana"
+      ],
+      "ru": {
+        "title": "Уборка после пожара в Астане | Astana Cleaning Pro",
+        "description": "Уборка после пожара в Астане: оценка сажи и копоти на доступных поверхностях, индивидуальный расчёт после проверки безопасности объекта.",
+        "h1": "Уборка после пожара в Астане",
+        "intro": "Astana Cleaning Pro принимает заявки на очистку доступных поверхностей от сажи и копоти после пожара. Работы возможны только после подтверждения безопасности объекта.",
+        "sections": [
+          {
+            "heading": "Что входит в согласование",
+            "text": "Оцениваем площадь, тип поверхностей, характер загрязнений и доступ к помещениям. Перечень подходящих работ согласуем индивидуально до начала уборки."
+          },
+          {
+            "heading": "Как рассчитывается стоимость",
+            "text": "Фиксированной цены за квадратный метр нет. Укажите адрес или район, площадь, пострадавшие комнаты и приложите фотографии, если их можно безопасно сделать."
+          },
+          {
+            "heading": "Границы услуги",
+            "text": "Уборка не заменяет обследование конструкций, электропроводки, восстановительный ремонт или специализированное устранение опасных загрязнений. В опасное помещение входить нельзя."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Можно ли заказать уборку сразу после пожара?",
+            "a": "Только после разрешения на безопасный доступ и оценки состояния объекта."
+          },
+          {
+            "q": "Гарантируется ли полное удаление запаха гари?",
+            "a": "Нет. Результат зависит от материалов и глубины загрязнения. Состав работ и ограничения обсуждаются после оценки."
+          }
+        ]
+      },
+      "kk": {
+        "title": "Астанада өрттен кейін тазалау | Astana Cleaning Pro",
+        "description": "Астанада өрттен кейін қолжетімді беттердегі күйе мен қара дақты тазалау. Нысан қауіпсіздігі тексерілгеннен кейін жеке есеп.",
+        "h1": "Астанада өрттен кейін тазалау",
+        "intro": "Astana Cleaning Pro өрттен кейін қолжетімді беттердегі күйені тазалау бойынша өтінім қабылдайды. Жұмыс нысан қауіпсіздігі расталғаннан кейін ғана жүргізіледі.",
+        "sections": [
+          {
+            "heading": "Жұмыс көлемін келісу",
+            "text": "Аудан, беттердің түрі, ластану сипаты және үй-жайға қолжетімділік бағаланады. Жұмыс тізімі алдын ала жеке келісіледі."
+          },
+          {
+            "heading": "Баға қалай есептеледі",
+            "text": "Шаршы метрге бекітілген баға жоқ. Ауданын, зақымданған бөлмелерді және мекенжайын көрсетіңіз. Қауіпсіз болса, фотосуреттер жіберіңіз."
+          },
+          {
+            "heading": "Қызмет шектеулері",
+            "text": "Тазалау құрылымдар мен электр сымдарын тексеруді, қалпына келтіру жөндеуін және қауіпті ластануды арнайы жоюды алмастырмайды. Қауіпті үй-жайға кіруге болмайды."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Өрттен кейін бірден тазалауға бола ма?",
+            "a": "Қауіпсіз кіруге рұқсат беріліп, нысан бағаланғаннан кейін ғана."
+          },
+          {
+            "q": "Күйік иісі толық кете ме?",
+            "a": "Кепілдік берілмейді. Нәтиже материалдар мен ластану тереңдігіне байланысты."
+          }
+        ]
+      },
+      "en": {
+        "title": "Post-fire cleaning in Astana | Astana Cleaning Pro",
+        "description": "Post-fire cleaning in Astana: assessment of soot on accessible surfaces and individual quotes after property safety checks.",
+        "h1": "Post-fire cleaning in Astana",
+        "intro": "Astana Cleaning Pro accepts enquiries for cleaning soot from accessible surfaces after a fire. Work is considered only after the property has been declared safe to enter.",
+        "sections": [
+          {
+            "heading": "Scope of work",
+            "text": "Floor area, surface types, contamination and access are assessed. The suitable scope is agreed individually before work."
+          },
+          {
+            "heading": "How pricing works",
+            "text": "There is no fixed square-metre rate. Provide the district or address, area, affected rooms and photos if they can be taken safely."
+          },
+          {
+            "heading": "Service boundaries",
+            "text": "Cleaning does not replace structural or electrical inspections, restoration work or specialist hazardous contamination remediation. Never enter an unsafe property."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Can I book immediately after a fire?",
+            "a": "Only after safe access has been authorised and the property assessed."
+          },
+          {
+            "q": "Is complete smoke odour removal guaranteed?",
+            "a": "No. Results depend on materials and contamination depth; limitations are discussed after assessment."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "chistka-bytovoy-tehniki-astana",
+      "related": [
+        "generalnaya-uborka-astana",
+        "uborka-kvartir-astana",
+        "uborka-posle-remonta-astana"
+      ],
+      "ru": {
+        "title": "Чистка бытовой техники в Астане | Astana Cleaning Pro",
+        "description": "Чистка бытовой техники от 3 000 ₸ в Астане. Уточните тип прибора, загрязнения и состав работ перед заказом.",
+        "h1": "Чистка бытовой техники в Астане",
+        "intro": "Astana Cleaning Pro принимает отдельные заявки на чистку бытовой техники. Подход зависит от материала, инструкции изготовителя и состояния прибора.",
+        "sections": [
+          {
+            "heading": "Какие приборы можно указать в заявке",
+            "text": "Укажите духовку, микроволновую печь или другую бытовую технику, которую нужно очистить. Внутренняя и наружная чистка согласуются отдельно."
+          },
+          {
+            "heading": "Стоимость и ограничения",
+            "text": "Начальная цена услуги — от 3 000 ₸. Сообщите количество приборов, модель и состояние. Ремонт, разборка электрических компонентов и устранение неисправностей не входят в клининг."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Можно заказать только чистку техники?",
+            "a": "Да, можно оформить отдельную заявку без уборки всей квартиры."
+          },
+          {
+            "q": "Включена ли внутренняя чистка в обычную уборку?",
+            "a": "Нет, согласуйте её отдельно до начала работ."
+          }
+        ]
+      },
+      "kk": {
+        "title": "Астанада тұрмыстық техниканы тазалау | Astana Cleaning Pro",
+        "description": "Астанада тұрмыстық техниканы тазалау 3 000 ₸ бастап. Құрылғы түрі, ластануы және жұмыс көлемі алдын ала келісіледі.",
+        "h1": "Астанада тұрмыстық техниканы тазалау",
+        "intro": "Astana Cleaning Pro тұрмыстық техниканы тазалау бойынша жеке өтінім қабылдайды. Әдіс материалға, өндіруші нұсқаулығына және құрылғы күйіне байланысты.",
+        "sections": [
+          {
+            "heading": "Қандай құрылғыларды көрсетуге болады",
+            "text": "Пешті, микротолқынды пешті немесе тазалау қажет басқа техниканы көрсетіңіз. Ішкі және сыртқы тазалау бөлек келісіледі."
+          },
+          {
+            "heading": "Баға және шектеулер",
+            "text": "Бастапқы баға 3 000 ₸. Құрылғылар саны мен күйін көрсетіңіз. Электр бөлшектерін жөндеу, бөлшектеу және ақауларды жою қызметке кірмейді."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Тек техниканы тазалауға тапсырыс беруге бола ма?",
+            "a": "Иә, бүкіл пәтерді тазалаусыз жеке өтінім беруге болады."
+          },
+          {
+            "q": "Ішкі тазалау әдеттегі тазалауға кіре ме?",
+            "a": "Жоқ, оны алдын ала бөлек келісу қажет."
+          }
+        ]
+      },
+      "en": {
+        "title": "Appliance cleaning in Astana | Astana Cleaning Pro",
+        "description": "Appliance cleaning in Astana from KZT 3,000. Confirm appliance type, condition and cleaning scope before booking.",
+        "h1": "Appliance cleaning in Astana",
+        "intro": "Astana Cleaning Pro accepts separate appliance cleaning enquiries. Suitable methods depend on materials, manufacturer instructions and condition.",
+        "sections": [
+          {
+            "heading": "What to include in your enquiry",
+            "text": "Identify the oven, microwave or other appliance. Internal and external cleaning are agreed separately."
+          },
+          {
+            "heading": "Price and service boundaries",
+            "text": "Starting price is KZT 3,000. Provide appliance count, model and condition. Electrical repairs, dismantling components and fixing faults are not cleaning services."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Can I book appliance cleaning alone?",
+            "a": "Yes, a separate enquiry is possible without full apartment cleaning."
+          },
+          {
+            "q": "Is internal appliance cleaning included in standard cleaning?",
+            "a": "No. Agree this separately before work begins."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "himchistka-stulev-astana",
+      "related": [
+        "himchistka-mebeli-astana",
+        "uborka-ofisov-astana",
+        "generalnaya-uborka-astana"
+      ],
+      "ru": {
+        "title": "Химчистка стульев в Астане | Astana Cleaning Pro",
+        "description": "Химчистка стульев с мягкой обивкой в Астане. Индивидуальный расчёт по количеству, ткани и загрязнениям.",
+        "h1": "Химчистка стульев в Астане",
+        "intro": "Astana Cleaning Pro принимает заявки на химчистку стульев для дома и коммерческих помещений. Возможность очистки зависит от обивки и её состояния.",
+        "sections": [
+          {
+            "heading": "Что влияет на расчёт",
+            "text": "Количество стульев, размеры мягких деталей, состав ткани, пятна и доступ к месту работ. Пришлите фотографии обивки и маркировки, если она есть."
+          },
+          {
+            "heading": "Особенности обработки",
+            "text": "Метод подбирают с учётом материала и риска повреждения. Удаление старых пятен, восстановление цвета и устранение повреждений ткани не гарантируются."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Можно заказать несколько стульев без дивана?",
+            "a": "Да, отправьте отдельную заявку с количеством стульев."
+          },
+          {
+            "q": "Есть ли фиксированная цена?",
+            "a": "Стоимость химчистки стульев рассчитывается по запросу."
+          }
+        ]
+      },
+      "kk": {
+        "title": "Астанада орындықтарды химиялық тазалау | Astana Cleaning Pro",
+        "description": "Астанада жұмсақ қаптамалы орындықтарды химиялық тазалау. Саны, матасы және ластануы бойынша жеке есеп.",
+        "h1": "Астанада орындықтарды химиялық тазалау",
+        "intro": "Astana Cleaning Pro үй және коммерциялық үй-жайлардағы орындықтарды химиялық тазалау бойынша өтінім қабылдайды. Әдіс қаптама мен оның күйіне байланысты.",
+        "sections": [
+          {
+            "heading": "Есепке әсер ететін жағдайлар",
+            "text": "Орындық саны, жұмсақ бөліктерінің көлемі, мата құрамы, дақтар және жұмыс орнына қолжетімділік. Қаптаманың фотосын жіберіңіз."
+          },
+          {
+            "heading": "Өңдеу ерекшеліктері",
+            "text": "Әдіс материал мен зақымдану қаупіне қарай таңдалады. Ескі дақтардың толық кетуіне, түс қалпына келуіне және мата ақауларын жоюға кепілдік жоқ."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Дивансыз бірнеше орындыққа тапсырыс беруге бола ма?",
+            "a": "Иә, орындық санын көрсетіп жеке өтінім беріңіз."
+          },
+          {
+            "q": "Бекітілген баға бар ма?",
+            "a": "Баға сұраныс бойынша жеке есептеледі."
+          }
+        ]
+      },
+      "en": {
+        "title": "Upholstered chair cleaning in Astana | Astana Cleaning Pro",
+        "description": "Upholstered chair cleaning in Astana. Request an individual quote based on quantity, fabric and condition.",
+        "h1": "Upholstered chair cleaning in Astana",
+        "intro": "Astana Cleaning Pro accepts chair upholstery cleaning enquiries for homes and commercial premises. Suitability depends on upholstery material and condition.",
+        "sections": [
+          {
+            "heading": "What affects the quote",
+            "text": "Number of chairs, size of upholstered areas, fabric, stains and site access. Send photos of the fabric and care label if available."
+          },
+          {
+            "heading": "Cleaning limitations",
+            "text": "Methods are selected for material compatibility. Complete removal of old stains, colour restoration and repair of damaged fabric are not guaranteed."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Can I book chairs without a sofa?",
+            "a": "Yes. Send a separate enquiry specifying chair quantity."
+          },
+          {
+            "q": "Is there a fixed price?",
+            "a": "Chair cleaning is quoted individually."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "stirka-glazhka-shtor-astana",
+      "related": [
+        "uborka-kvartir-astana",
+        "generalnaya-uborka-astana",
+        "moika-okon-astana"
+      ],
+      "ru": {
+        "title": "Стирка и глажка штор в Астане | Astana Cleaning Pro",
+        "description": "Стирка и глажка штор в Астане по индивидуальному расчёту. Уточнение ткани, размеров и дополнительных работ.",
+        "h1": "Стирка и глажка штор в Астане",
+        "intro": "Astana Cleaning Pro принимает заявки на стирку и глажку штор. Возможность ухода определяется составом ткани и маркировкой производителя.",
+        "sections": [
+          {
+            "heading": "Что указать для расчёта",
+            "text": "Количество полотен, размеры, материал, подкладка и загрязнения. Снятие и навешивание согласуются отдельно, включая безопасный доступ к карнизу."
+          },
+          {
+            "heading": "Уход за деликатными тканями",
+            "text": "Не все шторы допускают стирку или глажку. Если подходящий метод не подтверждён, обработку не обещаем. Усадку, восстановление цвета и удаление всех пятен гарантировать нельзя."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Нужна ли полная уборка квартиры?",
+            "a": "Нет, заявку на шторы можно оформить отдельно."
+          },
+          {
+            "q": "Сколько стоит услуга?",
+            "a": "Стирка, глажка и навешивание рассчитываются по запросу в зависимости от объёма и материала."
+          }
+        ]
+      },
+      "kk": {
+        "title": "Астанада перделерді жуу және үтіктеу | Astana Cleaning Pro",
+        "description": "Астанада перделерді жуу және үтіктеу жеке есеп бойынша. Мата, өлшем және қосымша жұмыс алдын ала анықталады.",
+        "h1": "Астанада перделерді жуу және үтіктеу",
+        "intro": "Astana Cleaning Pro перделерді жуу және үтіктеу бойынша өтінім қабылдайды. Күтім мүмкіндігі мата құрамы мен өндіруші белгісіне байланысты.",
+        "sections": [
+          {
+            "heading": "Есепке қажетті ақпарат",
+            "text": "Перде саны, өлшемі, материалы, астары және ластануы. Пердені шешу мен ілу және карнизге қауіпсіз қолжетімділік бөлек келісіледі."
+          },
+          {
+            "heading": "Нәзік маталар",
+            "text": "Барлық пердені жууға немесе үтіктеуге болмайды. Қолайлы әдіс расталмаса, өңдеу уәде етілмейді. Барлық дақты кетіруге, түсті қалпына келтіруге кепілдік жоқ."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Пәтерді толық тазалау қажет пе?",
+            "a": "Жоқ, пердеге жеке өтінім беруге болады."
+          },
+          {
+            "q": "Қызмет бағасы қанша?",
+            "a": "Жуу, үтіктеу және ілу көлем мен материалға қарай жеке есептеледі."
+          }
+        ]
+      },
+      "en": {
+        "title": "Curtain washing and ironing in Astana | Astana Cleaning Pro",
+        "description": "Curtain washing and ironing in Astana by individual quote. Confirm fabric, dimensions and additional services.",
+        "h1": "Curtain washing and ironing in Astana",
+        "intro": "Astana Cleaning Pro accepts curtain care enquiries. Suitability depends on fabric and manufacturer care labels.",
+        "sections": [
+          {
+            "heading": "Information for a quote",
+            "text": "Provide panel count, dimensions, material, lining and condition. Removal and rehanging, including safe access to curtain rails, are agreed separately."
+          },
+          {
+            "heading": "Delicate fabrics",
+            "text": "Not all curtains can be washed or ironed. Care is not promised without a suitable method. Complete stain removal, colour restoration and freedom from shrinkage cannot be guaranteed."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Do I need to book whole-apartment cleaning?",
+            "a": "No. Curtain care can be requested separately."
+          },
+          {
+            "q": "How much does it cost?",
+            "a": "Washing, ironing and rehanging are quoted according to material and scope."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "specializirovannaya-uborka-astana",
+      "related": [
+        "generalnaya-uborka-astana",
+        "uborka-posle-pozhara-astana",
+        "ozonirovanie-astana"
+      ],
+      "ru": {
+        "title": "Специализированная уборка после смерти в Астане | Astana Cleaning Pro",
+        "description": "Конфиденциальное обращение по специализированной уборке после смерти в Астане. Индивидуальная оценка безопасности и объёма работ.",
+        "h1": "Специализированная уборка после смерти в Астане",
+        "intro": "Astana Cleaning Pro принимает обращения по специализированной уборке после смерти. Мы понимаем деликатность ситуации. Возможность выполнения работ определяется после оценки объекта и необходимых компетенций.",
+        "sections": [
+          {
+            "heading": "Как обратиться",
+            "text": "Сообщите район, примерную площадь и состояние объекта без лишних персональных сведений. Не заходите в опасное помещение ради фотографий. Доступ возможен только после разрешения уполномоченных служб, если оно требуется."
+          },
+          {
+            "heading": "Границы услуг",
+            "text": "Обычный клининг не заменяет специализированное удаление биологических загрязнений, лицензируемые работы или медицинскую дезинфекцию. Если необходимые условия и компетенции отсутствуют, заказ не принимается. Стоимость определяется индивидуально."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Можно ли узнать цену без публичного обсуждения?",
+            "a": "Да, детали можно обсудить напрямую через телефон или WhatsApp."
+          },
+          {
+            "q": "Гарантируется ли обеззараживание?",
+            "a": "Нет. Состав и возможность безопасных работ необходимо оценить отдельно."
+          }
+        ]
+      },
+      "kk": {
+        "title": "Астанада адам қайтыс болғаннан кейін арнайы тазалау | Astana Cleaning Pro",
+        "description": "Астанада адам қайтыс болғаннан кейін арнайы тазалау бойынша құпия өтінім. Қауіпсіздік пен жұмыс көлемін жеке бағалау.",
+        "h1": "Астанада адам қайтыс болғаннан кейін арнайы тазалау",
+        "intro": "Astana Cleaning Pro адам қайтыс болғаннан кейін арнайы тазалау бойынша өтінім қабылдайды. Жағдайдың күрделілігін ескереміз. Қызмет мүмкіндігі қауіпсіздік пен қажетті біліктілікке қарай бағаланады.",
+        "sections": [
+          {
+            "heading": "Қалай хабарласуға болады",
+            "text": "Ауданын, шамамен аумағын және нысан күйін артық жеке деректерсіз хабарлаңыз. Фото үшін қауіпті жерге кірмеңіз. Қажет болса, уәкілетті қызметтердің рұқсаты алынуы керек."
+          },
+          {
+            "heading": "Қызмет шектеулері",
+            "text": "Әдеттегі клининг биологиялық ластануды арнайы жоюды, лицензия талап етілетін жұмысты немесе медициналық дезинфекцияны алмастырмайды. Қауіпсіздік пен қажетті біліктілік қамтамасыз етілмесе, тапсырыс қабылданбайды. Баға жеке есептеледі."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Бағаны жеке талқылауға бола ма?",
+            "a": "Иә, телефон немесе WhatsApp арқылы хабарласыңыз."
+          },
+          {
+            "q": "Зарарсыздандыруға кепілдік бар ма?",
+            "a": "Жоқ. Қауіпсіз жұмыс мүмкіндігін бөлек бағалау қажет."
+          }
+        ]
+      },
+      "en": {
+        "title": "Specialist cleaning after a death in Astana | Astana Cleaning Pro",
+        "description": "Discreet enquiries about specialist cleaning after a death in Astana. Individual safety and scope assessment.",
+        "h1": "Specialist cleaning after a death in Astana",
+        "intro": "Astana Cleaning Pro accepts enquiries about specialist cleaning after a death. We recognise the sensitivity of the situation. Work depends on property assessment and required qualifications.",
+        "sections": [
+          {
+            "heading": "How to enquire",
+            "text": "Provide district, approximate area and property condition without unnecessary personal details. Do not enter unsafe areas to take photographs. Access must be authorised by relevant authorities when required."
+          },
+          {
+            "heading": "Service boundaries",
+            "text": "Ordinary cleaning does not replace specialist biological contamination remediation, regulated work or medical disinfection. Work is declined when safety or necessary competence cannot be established. Pricing is individual."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Can I discuss a quote privately?",
+            "a": "Yes. Contact the company directly by phone or WhatsApp."
+          },
+          {
+            "q": "Is disinfection guaranteed?",
+            "a": "No. Safe scope and suitability must be assessed separately."
+          }
+        ]
+      }
     }
   ]
 }

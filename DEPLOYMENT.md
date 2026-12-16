@@ -4,7 +4,7 @@ The production document root is `httpdocs`. GitHub is the source repository; a G
 
 ## Build and verify
 
-Use Node 22+ and `npm ci`, `npm run build`, `npm test`. The builder emits 15 pages in each of Russian (root), Kazakh (`/kk/`) and English (`/en/`). Existing calculators and enquiry contacts remain in `site.js` and `script.js`. `service-content.json` contains edited service copy. All content, metadata, canonical and reciprocal language links are present in HTML without JavaScript.
+Use Node 22+ and `npm ci`, `npm run build`, `npm test`. The builder emits 21 pages in each of Russian (root), Kazakh (`/kk/`) and English (`/en/`). Existing calculators and enquiry contacts remain in `site.js` and `script.js`. `service-content.json` contains edited service copy. All content, metadata, canonical and reciprocal language links are present in HTML without JavaScript.
 
 ## Upload
 

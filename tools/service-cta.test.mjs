@@ -37,7 +37,7 @@ function followsEstimator(anchor,lang,type){
   assert.deepEqual(c.errors,[]);
  }finally{c.close();}
 }
-const targets=[['uborka-kvartir-astana','general'],['generalnaya-uborka-astana','general'],['uborka-posle-remonta-astana','renovation'],['himchistka-mebeli-astana','extras'],['moika-okon-astana','extras'],['uborka-ofisov-astana',null]];
+const targets=[['uborka-kvartir-astana','general'],['generalnaya-uborka-astana','general'],['uborka-posle-remonta-astana','renovation'],['himchistka-mebeli-astana','extras'],['moika-okon-astana','extras'],['uborka-ofisov-astana',null],['ozonirovanie-astana',null],['uborka-posle-pozhara-astana',null],['chistka-bytovoy-tehniki-astana',null],['himchistka-stulev-astana',null],['stirka-glazhka-shtor-astana',null],['specializirovannaya-uborka-astana',null]];
 for(const lang of ['ru','kk','en']){
  for(const [slug,type]of targets)check(lang+': '+slug+' primary and mobile CTA destination',()=>{
   const c=load(prefix(lang)+slug+'.html');try{

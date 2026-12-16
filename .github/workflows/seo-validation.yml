@@ -1,0 +1,43 @@
+name: SEO build and release validation
+on:
+  pull_request:
+  push:
+    branches: [seo-geo-dec2026, main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npm test
+      - run: python3 tools/package_release.py /tmp/acpro-release.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: acpro-validated-plesk-release
+          path: |
+            /tmp/acpro-release.zip
+            /tmp/acpro-release.manifest.json
+          if-no-files-found: error
+          retention-days: 7
+      - name: Audit current public domain (read-only)
+        continue-on-error: true
+        run: python3 tools/check_production.py
+      - name: Save public-domain audit
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: acpro-production-seo-audit
+          path: production-seo-audit.json
+          if-no-files-found: warn
+          retention-days: 7

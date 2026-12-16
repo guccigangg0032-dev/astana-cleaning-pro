@@ -39,12 +39,12 @@ let manifest,content;
 try{manifest=JSON.parse(read('seo-manifest.json'));content=JSON.parse(read('service-content.json'));}
 catch{console.error(JSON.stringify({status:'FAILED',reason:'Built manifest/service-content JSON missing or invalid.'}));process.exit(1);}
 check(manifest.canonicalOrigin===ORIGIN,'Manifest canonicalOrigin must be the primary HTTPS host.');
-check(Array.isArray(content.pages)&&content.pages.length===6,'Expected six service-content pages.');
+check(Array.isArray(content.pages)&&content.pages.length===12,'Expected twelve service-content pages.');
 const serviceSlugs=new Set((content.pages??[]).map(p=>p.slug));
 for(const slug of serviceSlugs)check(typeof slug==='string'&&/^[a-z0-9-]+$/.test(slug),'Service slug must have no extension, slash or unsafe characters.');
 const slugs=new Set([...BASE,...serviceSlugs]);
-check(slugs.size===15,'Expected nine base slugs plus six distinct service slugs.');
-check(Array.isArray(manifest.pages)&&manifest.pages.length===45,'Expected 45 manifest entries (15 slugs × 3 languages).');
+check(slugs.size===21,'Expected nine base slugs plus twelve distinct service slugs.');
+check(Array.isArray(manifest.pages)&&manifest.pages.length===63,'Expected 63 manifest entries (21 slugs × 3 languages).');
 const entries=manifest.pages??[],byUrl=new Map(),byKey=new Map();
 for(const e of entries){
   check(slugs.has(e.slug)&&LANGS.includes(e.lang),'Manifest entry has an unexpected slug/language.');
@@ -141,7 +141,7 @@ for(const relative of htmlFiles){
   }
 }
 for(const e of entries)check(exists(diskPath(new URL(e.url))),'Manifest URL missing HTML: '+e.url);
-check(serviceSchemaCount===18,'Expected 18 Service entities (six services × three languages).');
+check(serviceSchemaCount===36,'Expected 36 Service entities (twelve services × three languages).');
 
 // Explicit reciprocal checks across emitted HTML, independent of manifest formatting.
 for(const [relative,{doc}]of docs){
@@ -159,7 +159,16 @@ try{
   check(xml.documentElement.namespaceURI==='http://www.sitemaps.org/schemas/sitemap/0.9','Sitemap namespace invalid.');
   const locs=[...xml.querySelectorAll('url > loc')].map(x=>normalized(x.textContent));
   check(new Set(locs).size===locs.length,'Duplicate sitemap loc.');
-  for(const e of entries)check(locs.includes(e.url),'Manifest URL omitted from sitemap: '+e.url);
+  for(const e of entries){
+    check(locs.includes(e.url),'Manifest URL omitted from sitemap: '+e.url);
+    const u=[...xml.getElementsByTagNameNS('http://www.sitemaps.org/schemas/sitemap/0.9','url')].find(n=>n.getElementsByTagNameNS('http://www.sitemaps.org/schemas/sitemap/0.9','loc')[0]?.textContent===e.url);
+    const links=[...(u?.getElementsByTagNameNS('http://www.w3.org/1999/xhtml','link')??[])];
+    check(links.length===4,'Sitemap must contain four alternate links: '+e.url);
+    for(const lang of [...LANGS,'x-default']){
+      const expected=byKey.get(e.slug+':'+(lang==='x-default'?'ru':lang))?.url;
+      check(links.filter(n=>n.getAttribute('rel')==='alternate'&&n.getAttribute('hreflang')===lang&&n.getAttribute('href')===expected).length===1,'Sitemap alternate incorrect: '+e.url+' '+lang);
+    }
+  }
   for(const loc of locs){check(primaryUrl(loc),'Sitemap contains noncanonical URL.');check(exists(diskPath(new URL(loc))),'Sitemap URL missing local file: '+loc);}
 }catch{fail('Sitemap missing or invalid XML.');}
 try{
