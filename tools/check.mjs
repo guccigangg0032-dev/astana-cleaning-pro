@@ -159,7 +159,16 @@ try{
   check(xml.documentElement.namespaceURI==='http://www.sitemaps.org/schemas/sitemap/0.9','Sitemap namespace invalid.');
   const locs=[...xml.querySelectorAll('url > loc')].map(x=>normalized(x.textContent));
   check(new Set(locs).size===locs.length,'Duplicate sitemap loc.');
-  for(const e of entries)check(locs.includes(e.url),'Manifest URL omitted from sitemap: '+e.url);
+  for(const e of entries){
+    check(locs.includes(e.url),'Manifest URL omitted from sitemap: '+e.url);
+    const u=[...xml.getElementsByTagNameNS('http://www.sitemaps.org/schemas/sitemap/0.9','url')].find(n=>n.getElementsByTagNameNS('http://www.sitemaps.org/schemas/sitemap/0.9','loc')[0]?.textContent===e.url);
+    const links=[...(u?.getElementsByTagNameNS('http://www.w3.org/1999/xhtml','link')??[])];
+    check(links.length===4,'Sitemap must contain four alternate links: '+e.url);
+    for(const lang of [...LANGS,'x-default']){
+      const expected=byKey.get(e.slug+':'+(lang==='x-default'?'ru':lang))?.url;
+      check(links.filter(n=>n.getAttribute('rel')==='alternate'&&n.getAttribute('hreflang')===lang&&n.getAttribute('href')===expected).length===1,'Sitemap alternate incorrect: '+e.url+' '+lang);
+    }
+  }
   for(const loc of locs){check(primaryUrl(loc),'Sitemap contains noncanonical URL.');check(exists(diskPath(new URL(loc))),'Sitemap URL missing local file: '+loc);}
 }catch{fail('Sitemap missing or invalid XML.');}
 try{
