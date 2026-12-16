@@ -4,7 +4,7 @@ const DATA={"ru":{"nav":["Главная","Услуги","Цены","О комп
 'use strict';
 const pages=['index.html','services.html','prices.html','about.html','faq.html','careers.html','induction.html','partners.html','contact.html'];
 const ids=['home','services','prices','about','faq','careers','induction','partners','contact'];
-const serviceSlugs=['uborka-kvartir-astana','generalnaya-uborka-astana','uborka-posle-remonta-astana','himchistka-mebeli-astana','moika-okon-astana','uborka-ofisov-astana','ozonirovanie-astana','uborka-posle-pozhara-astana'];
+const serviceSlugs=['uborka-kvartir-astana','generalnaya-uborka-astana','uborka-posle-remonta-astana','himchistka-mebeli-astana','moika-okon-astana','uborka-ofisov-astana','ozonirovanie-astana','uborka-posle-pozhara-astana','chistka-bytovoy-tehniki-astana','himchistka-stulev-astana','stirka-glazhka-shtor-astana','specializirovannaya-uborka-astana'];
 pages.push(...serviceSlugs.map(x=>x+'.html'));ids.push(...serviceSlugs);
 const known=['ru','kk','en'];
 const urlLang=new URLSearchParams(location.search).get('lang');
@@ -17,7 +17,7 @@ const href=(p)=>localePath(pages[ids.indexOf(p)]);
 const estimateHref=service=>href('prices')+'?service='+service+'#'+(service==='extras'?'extraNotice':'estimate');
 // Only use tariffs that the calculator actually supports. Offices need an individual quote.
 const estimateTypes={'uborka-kvartir-astana':'general','generalnaya-uborka-astana':'general','uborka-posle-remonta-astana':'renovation','himchistka-mebeli-astana':'extras','moika-okon-astana':'extras'};
-const quoteOnly=['uborka-ofisov-astana','ozonirovanie-astana','uborka-posle-pozhara-astana'].includes(page);
+const quoteOnly=['uborka-ofisov-astana','ozonirovanie-astana','uborka-posle-pozhara-astana','chistka-bytovoy-tehniki-astana','himchistka-stulev-astana','stirka-glazhka-shtor-astana','specializirovannaya-uborka-astana'].includes(page);
 const chooseType=lang==='ru'?'Выбрать вид уборки':lang==='kk'?'Тазалау түрін таңдау':'Choose a cleaning type';
 if(location.hostname.endsWith('.github.io')){location.replace('https://acpro.kz'+localePath(pages[current])+location.search+location.hash);return;}
 const wapp=(msg)=>'https://wa.me/77776146664?text='+encodeURIComponent(msg||t.waContact);
@@ -39,7 +39,7 @@ const pagehead=(tag,title,lead)=>'<section class="subpage-head section"><div cla
 const cta=()=>'<section class="final-cta section"><div class="container"><div class="cta-shell"><div><span class="kicker light">ASTANA CLEANING PRO</span><h2>'+t.home.ctaTitle+'</h2><p>'+t.home.ctaLead+'</p><div class="cta-actions">'+link(t.write,wapp(),'btn btn-white')+'<a class="call-link" href="tel:+77776146664">+7 777 614 66 64</a></div></div><div class="cta-decoration"><img src="/assets/mark.svg" alt=""></div></div></div></section>';
 const serviceCard=(s,i)=>'<article class="service-card"><span class="service-symbol" aria-hidden="true">'+icons[i%icons.length]+'</span><h3>'+s[0]+'</h3><p>'+s[1]+'</p>'+
  (i<2?'<a class="service-scope-link" href="'+href('services')+'#'+(i===0?'scope-general':'scope-maintenance')+'">'+t.scopes.title+' ↗</a>':'')+
- ([0,1,2,3,4,5,6].includes(i)?'<a class="service-scope-link" href="'+href(serviceSlugs[({0:1,1:0,2:2,3:3,4:6,5:7,6:4})[i]])+'">'+s[0]+' ↗</a>':'')+'<div class="service-foot"><strong>'+(s[2]?t.from+' '+s[2]:t.individual)+'</strong><a href="'+(s[3]==='contact'?wapp(t.waContact+' '+s[0]):s[3]==='induction'?href('induction'):estimateHref(s[3]))+'">'+t.confirm+' ↗</a></div></article>';
+ ([0,1,2,3,4,5,6,7,8,9,10].includes(i)?'<a class="service-scope-link" href="'+href(serviceSlugs[({0:1,1:0,2:2,3:3,4:6,5:7,6:4,7:8,8:9,9:11,10:10})[i]])+'">'+s[0]+' ↗</a>':'')+'<div class="service-foot"><strong>'+(s[2]?t.from+' '+s[2]:t.individual)+'</strong><a href="'+(s[3]==='contact'?wapp(t.waContact+' '+s[0]):s[3]==='induction'?href('induction'):estimateHref(s[3]))+'">'+t.confirm+' ↗</a></div></article>';
 const scopes=()=>{
  const q=t.scopes;
  const list=arr=>'<ul class="scope-list">'+arr.map(x=>'<li><span class="scope-check">✓</span><span>'+x+'</span></li>').join('')+'</ul>';
