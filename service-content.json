@@ -760,6 +760,202 @@
           }
         ]
       }
+    },
+    {
+      "slug": "ozonirovanie-astana",
+      "related": [
+        "generalnaya-uborka-astana",
+        "uborka-kvartir-astana",
+        "uborka-posle-pozhara-astana"
+      ],
+      "ru": {
+        "title": "Озонирование помещений в Астане | Astana Cleaning Pro",
+        "description": "Озонирование пустых помещений в Астане от 12 000 ₸ после оценки задачи. Условия безопасности, ограничения и предварительный расчёт.",
+        "h1": "Озонирование помещений в Астане",
+        "intro": "Astana Cleaning Pro принимает заявки на специализированное озонирование пустых помещений. Возможность обработки оценивается индивидуально; озон опасен при вдыхании.",
+        "sections": [
+          {
+            "heading": "Сколько стоит озонирование",
+            "text": "Начальная стоимость — от 12 000 ₸. Для расчёта сообщите площадь, высоту потолков, источник запаха, назначение помещения и район Астаны. Итоговую цену согласуем до работ."
+          },
+          {
+            "heading": "Когда обработку не проводят",
+            "text": "В помещении не должно быть людей и животных. Важно исключить воздействие на соседние помещения. Возвращение допускается только после проветривания и подтверждения безопасной концентрации специалистом. Если безопасные условия нельзя обеспечить, обработка не проводится."
+          },
+          {
+            "heading": "Ограничения услуги",
+            "text": "Озонирование не заменяет удаление источника запаха, устранение протечек и плесени, механическую очистку и вентиляцию. Полное удаление запаха и обеззараживание не гарантируются."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Можно ли находиться внутри во время обработки?",
+            "a": "Нет. Озон вреден при вдыхании. Доступ в помещение согласуется после подтверждения безопасных условий."
+          },
+          {
+            "q": "Как узнать цену для 200 м²?",
+            "a": "Укажите площадь, высоту потолков и причину обращения. Для объекта 200 м² требуется индивидуальный расчёт, а не умножение стартовой цены на площадь."
+          }
+        ]
+      },
+      "kk": {
+        "title": "Астанада үй-жайды озондау | Astana Cleaning Pro",
+        "description": "Астанада бос үй-жайды озондау 12 000 ₸ бастап. Қауіпсіздік талаптары, шектеулер және алдын ала есеп.",
+        "h1": "Астанада үй-жайды озондау",
+        "intro": "Astana Cleaning Pro бос үй-жайды арнайы озондау бойынша өтінім қабылдайды. Өңдеу мүмкіндігі жеке бағаланады. Озонды жұту денсаулыққа қауіпті.",
+        "sections": [
+          {
+            "heading": "Озондау бағасы",
+            "text": "Бастапқы баға 12 000 ₸ бастап. Есеп үшін ауданын, төбе биіктігін, иіс көзін, үй-жайдың мақсатын және Астана ауданын көрсетіңіз. Соңғы баға жұмысқа дейін келісіледі."
+          },
+          {
+            "heading": "Қауіпсіздік шарттары",
+            "text": "Үй-жайда адамдар мен жануарлар болмауы керек. Көрші үй-жайларға әсер етпеу қажет. Желдетуден және маман қауіпсіз концентрацияны растағаннан кейін ғана кіруге болады. Қауіпсіздік қамтамасыз етілмесе, өңдеу жүргізілмейді."
+          },
+          {
+            "heading": "Қызмет шектеулері",
+            "text": "Озондау иіс көзін, су ағуын немесе зеңді жоюды, механикалық тазалауды және желдетуді алмастырмайды. Иістің толық кетуіне және зарарсыздандыруға кепілдік берілмейді."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Өңдеу кезінде іште болуға бола ма?",
+            "a": "Жоқ. Озонды жұту зиянды. Қауіпсіз жағдай расталғаннан кейін ғана кіруге болады."
+          },
+          {
+            "q": "200 м² үшін бағаны қалай білемін?",
+            "a": "Ауданын, төбе биіктігін және өтінім себебін көрсетіңіз. 200 м² нысан үшін жеке есеп қажет."
+          }
+        ]
+      },
+      "en": {
+        "title": "Ozone treatment in Astana | Astana Cleaning Pro",
+        "description": "Ozone treatment for vacant premises in Astana from KZT 12,000, subject to assessment. Safety, limitations and individual quotes.",
+        "h1": "Ozone treatment in Astana",
+        "intro": "Astana Cleaning Pro accepts enquiries for specialist ozone treatment of vacant premises. Suitability is assessed individually; inhaling ozone is hazardous.",
+        "sections": [
+          {
+            "heading": "How much does ozone treatment cost?",
+            "text": "Starting price: KZT 12,000. Provide floor area, ceiling height, odour source, property use and district in Astana. The final price is agreed before work."
+          },
+          {
+            "heading": "Safety requirements",
+            "text": "People and animals must be absent, and exposure in neighbouring spaces must be prevented. Re-entry is permitted only after ventilation and confirmation of a safe concentration by a specialist. Treatment is not performed if safe conditions cannot be ensured."
+          },
+          {
+            "heading": "Limitations",
+            "text": "Ozone treatment does not replace removal of odour sources, remediation of leaks or mould, physical cleaning or ventilation. Complete odour removal and disinfection are not guaranteed."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Can I stay inside during treatment?",
+            "a": "No. Ozone is harmful to breathe. Access is allowed only after safe conditions are confirmed."
+          },
+          {
+            "q": "What is the price for 200 m²?",
+            "a": "Provide the floor area, ceiling height and reason for the enquiry. A 200 m² property needs an individual quote."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "uborka-posle-pozhara-astana",
+      "related": [
+        "generalnaya-uborka-astana",
+        "uborka-posle-remonta-astana",
+        "ozonirovanie-astana"
+      ],
+      "ru": {
+        "title": "Уборка после пожара в Астане | Astana Cleaning Pro",
+        "description": "Уборка после пожара в Астане: оценка сажи и копоти на доступных поверхностях, индивидуальный расчёт после проверки безопасности объекта.",
+        "h1": "Уборка после пожара в Астане",
+        "intro": "Astana Cleaning Pro принимает заявки на очистку доступных поверхностей от сажи и копоти после пожара. Работы возможны только после подтверждения безопасности объекта.",
+        "sections": [
+          {
+            "heading": "Что входит в согласование",
+            "text": "Оцениваем площадь, тип поверхностей, характер загрязнений и доступ к помещениям. Перечень подходящих работ согласуем индивидуально до начала уборки."
+          },
+          {
+            "heading": "Как рассчитывается стоимость",
+            "text": "Фиксированной цены за квадратный метр нет. Укажите адрес или район, площадь, пострадавшие комнаты и приложите фотографии, если их можно безопасно сделать."
+          },
+          {
+            "heading": "Границы услуги",
+            "text": "Уборка не заменяет обследование конструкций, электропроводки, восстановительный ремонт или специализированное устранение опасных загрязнений. В опасное помещение входить нельзя."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Можно ли заказать уборку сразу после пожара?",
+            "a": "Только после разрешения на безопасный доступ и оценки состояния объекта."
+          },
+          {
+            "q": "Гарантируется ли полное удаление запаха гари?",
+            "a": "Нет. Результат зависит от материалов и глубины загрязнения. Состав работ и ограничения обсуждаются после оценки."
+          }
+        ]
+      },
+      "kk": {
+        "title": "Астанада өрттен кейін тазалау | Astana Cleaning Pro",
+        "description": "Астанада өрттен кейін қолжетімді беттердегі күйе мен қара дақты тазалау. Нысан қауіпсіздігі тексерілгеннен кейін жеке есеп.",
+        "h1": "Астанада өрттен кейін тазалау",
+        "intro": "Astana Cleaning Pro өрттен кейін қолжетімді беттердегі күйені тазалау бойынша өтінім қабылдайды. Жұмыс нысан қауіпсіздігі расталғаннан кейін ғана жүргізіледі.",
+        "sections": [
+          {
+            "heading": "Жұмыс көлемін келісу",
+            "text": "Аудан, беттердің түрі, ластану сипаты және үй-жайға қолжетімділік бағаланады. Жұмыс тізімі алдын ала жеке келісіледі."
+          },
+          {
+            "heading": "Баға қалай есептеледі",
+            "text": "Шаршы метрге бекітілген баға жоқ. Ауданын, зақымданған бөлмелерді және мекенжайын көрсетіңіз. Қауіпсіз болса, фотосуреттер жіберіңіз."
+          },
+          {
+            "heading": "Қызмет шектеулері",
+            "text": "Тазалау құрылымдар мен электр сымдарын тексеруді, қалпына келтіру жөндеуін және қауіпті ластануды арнайы жоюды алмастырмайды. Қауіпті үй-жайға кіруге болмайды."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Өрттен кейін бірден тазалауға бола ма?",
+            "a": "Қауіпсіз кіруге рұқсат беріліп, нысан бағаланғаннан кейін ғана."
+          },
+          {
+            "q": "Күйік иісі толық кете ме?",
+            "a": "Кепілдік берілмейді. Нәтиже материалдар мен ластану тереңдігіне байланысты."
+          }
+        ]
+      },
+      "en": {
+        "title": "Post-fire cleaning in Astana | Astana Cleaning Pro",
+        "description": "Post-fire cleaning in Astana: assessment of soot on accessible surfaces and individual quotes after property safety checks.",
+        "h1": "Post-fire cleaning in Astana",
+        "intro": "Astana Cleaning Pro accepts enquiries for cleaning soot from accessible surfaces after a fire. Work is considered only after the property has been declared safe to enter.",
+        "sections": [
+          {
+            "heading": "Scope of work",
+            "text": "Floor area, surface types, contamination and access are assessed. The suitable scope is agreed individually before work."
+          },
+          {
+            "heading": "How pricing works",
+            "text": "There is no fixed square-metre rate. Provide the district or address, area, affected rooms and photos if they can be taken safely."
+          },
+          {
+            "heading": "Service boundaries",
+            "text": "Cleaning does not replace structural or electrical inspections, restoration work or specialist hazardous contamination remediation. Never enter an unsafe property."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Can I book immediately after a fire?",
+            "a": "Only after safe access has been authorised and the property assessed."
+          },
+          {
+            "q": "Is complete smoke odour removal guaranteed?",
+            "a": "No. Results depend on materials and contamination depth; limitations are discussed after assessment."
+          }
+        ]
+      }
     }
   ]
 }
